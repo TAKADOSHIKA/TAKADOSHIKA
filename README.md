@@ -1,4 +1,4 @@
-Hola, soy TAKADOSHIKA 👋
+Hola, soy takado 👋
 
 Estoy aprendiendo a programar desde cero.
 Me interesa apps, páginas web, juegos, etc.
